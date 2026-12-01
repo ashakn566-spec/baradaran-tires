@@ -1,0 +1,8 @@
+:HL["/baradaran-tires/_next/static/chunks/0a5ph5bpine9j.css","style"]
+:HL["/baradaran-tires/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/baradaran-tires/_next/static/media/3146272aa7a4924e-s.p.21se6xk6bxqs6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/baradaran-tires/_next/static/media/413d8ff922cbc3a2-s.p.2avnhkksosb5d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/baradaran-tires/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"services","h":96,"c":"$Q2"}]]
+0:{"b":"ohD78Zn9A59QMUf8ivjah","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
